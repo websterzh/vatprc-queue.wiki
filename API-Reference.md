@@ -1,20 +1,32 @@
 # Endpoints
 
-`GET /v1/{airport}/queue` - gets the current queue for `airport`
 
 ***
 
-`GET /v1/{airport}/ws` - gets a WebSocket connection regularly returning the queue for `airport`
+### `GET /v1/{airport}/queue`
+
+This endpoint gets the current queue for `airport`.
 
 ***
 
-`PATCH /v1/{airport}/status` - updates status for an aircraft in the queue for `airport`
+### `GET /v1/{airport}/ws`
 
-### Parameters
+This endpoint gets a WebSocket connection regularly returning the queue for `airport`
+
+***
+
+
+***
+
+### `PATCH /v1/{airport}/status`
+
+This endpoint updates status for an aircraft in the queue for `airport`
+
+#### Parameters
 - `cid: string` CID for the target aircraft
 - `status: int` an ID corresponding to the new status
 
-### Example Request
+#### Example Request
 
 ```json
 {
@@ -25,14 +37,16 @@
 
 ***
 
-`PATCH /v1/{airport}/order` - updates order for an aircraft in the queue for `airport`
+### `PATCH /v1/{airport}/order`
 
-### Parameters
+This endpoint updates order for an aircraft in the queue for `airport`
+
+#### Parameters
 - `cid: string` CID for the target aircraft
 - `before: string` CID to place the target right before the specific aircraft 
   - if set to `"-1"`, the aircraft will be placed right after the last aircraft with the same status number
 
-### Example Request
+#### Example Request
 
 ```json
 {
