@@ -34,7 +34,9 @@ This endpoint gets the current queue for `airport`.
 
 ### `GET /v1/{airport}/ws`
 
-This endpoint gets a WebSocket connection regularly returning the queue for `airport`
+This endpoint gets a WebSocket connection regularly returning the queue for `airport`.
+
+Note: Sending data to the server in the WebSocket will close the connection.
 
 ***
 
