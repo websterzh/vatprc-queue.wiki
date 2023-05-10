@@ -7,6 +7,29 @@
 
 This endpoint gets the current queue for `airport`.
 
+#### Example Response 
+
+```json
+{
+  "data": [
+    {
+      "status": 3,
+      "cid": "10000001",
+      "extra": {
+        "callsign": "CCA999",
+        "departure": "ZBAA",
+        "arrival": "ZSSS"
+      }
+    },
+    {
+      "status": 4,
+      "cid": "10000002",
+      "extra": null
+    }
+  ]
+}
+```
+
 ***
 
 ### `GET /v1/{airport}/ws`
