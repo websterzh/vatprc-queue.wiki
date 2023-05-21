@@ -14,16 +14,16 @@ This endpoint gets the current queue for `airport`.
   "data": [
     {
       "status": 3,
-      "cid": "10000001",
+      "callsign": "CCA999",
       "extra": {
-        "callsign": "CCA999",
+        "cid": "10000001",
         "departure": "ZBAA",
         "arrival": "ZSSS"
       }
     },
     {
       "status": 4,
-      "cid": "10000002",
+      "callsign": "CCA998",
       "extra": null
     }
   ]
@@ -48,14 +48,14 @@ Note: Sending data to the server in the WebSocket will close the connection.
 This endpoint updates status for an aircraft in the queue for `airport`
 
 #### Parameters
-- `cid: string` CID for the target aircraft
+- `callsign: string` callsign for the target aircraft
 - `status: int` an ID corresponding to the new status
 
 #### Example Request
 
 ```json
 {
-    "cid": "10000001",
+    "callsign": "CCA999",
     "status": 0
 }
 ```
@@ -67,15 +67,15 @@ This endpoint updates status for an aircraft in the queue for `airport`
 This endpoint updates order for an aircraft in the queue for `airport`
 
 #### Parameters
-- `cid: string` CID for the target aircraft
-- `before: string` CID to place the target right before the specific aircraft 
+- `callsign: string` callsign for the target aircraft
+- `before: string` callsign to place the target right before the specific aircraft 
   - if set to `"-1"`, the aircraft will be placed right after the last aircraft with the same status number
 
 #### Example Request
 
 ```json
 {
-    "cid": "10000001",
+    "callsign": "CCA999",
     "before": "-1"
 }
 ```
