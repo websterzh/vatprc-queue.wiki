@@ -81,3 +81,12 @@ This endpoint updates order for an aircraft in the queue for `airport`
 ```
 
 ***
+
+### `DELETE /v1/{airport}/status/{callsign}`
+
+This endpoint deletes status for an aircraft, namely `callsign` in the queue for `airport`
+
+#### Parameters
+- `callsign: string` callsign for the target aircraft
+
+***
